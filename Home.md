@@ -10,7 +10,7 @@ This style guide evolves over time as additional conventions are identified and 
 Many projects have their own coding style guidelines. In the event of any conflicts, such project-specific guides take precedence for that project.
 
 
-## IDE of Champions
+### IDE of Champions
 This guide is made with users of [Sublime Text](http://www.sublimetext.com) in mind. Therefore, the following settings and plug-ins suggested may only apply to this specific brand of text editor.
 
 
