@@ -39,13 +39,14 @@ For Sublime Text users, you can set the following variables on your `Preferences
 
 You can also install [TrailingSpaces](https://github.com/SublimeText/TrailingSpaces) to only keep the relevant white spaces in your code.
 
-For your views, use separate lines for the tag's `class`, and `id` definitions. Use additional spaces to 
-align the `id` with the first definition.
+For your views, use separate lines for the tag's `class`, and `id` definitions. Always add the classes on the first line, and then the `id` on the next. Use additional spaces to align the start of the next line with the starting character of the first definition.
 
 ```
-<Label class="dash-button-text"
-       id="lblProfileSettings"
-       text="Settings" />
+<View class="dash-button"
+      id="vwProfileSettings">
+    <Label class="dash-button-text"
+           text="Settings" />
+</View>
 ```
 
 ### The Equals Sign and the Colon
