@@ -1,3 +1,5 @@
+Sample `controllers/index.js` file.
+
 ```
 var args = arguments[0] || {};
 
