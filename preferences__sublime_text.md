@@ -31,3 +31,43 @@ Sample `Preferences.sublime-settings` file.
     "word_separators": "./\\()\"'-:,.;<>~!@#$%^&*|+=[]{}`~?"
 }
 ```
+
+Sample `Default (OSX).sublime-keymap`
+```
+[
+    {
+        "keys": ["command+option+shift+w"],
+        "command": "close_all"
+    },
+    {
+        "keys": ["command+shift+`"],
+        "command": "clone_file"
+    },
+    {
+        "keys": ["command+shift+enter"],
+        "command": "toggle_side_bar"
+    },
+    {
+        "keys": ["command+\\", "="],
+        "command": "expand_tabs"
+    },
+    {
+        "keys": ["command+\\", "-"],
+        "command": "unexpand_tabs"
+    },
+    {
+        "keys": ["option+shift+up"],
+        "command": "select_lines",
+        "args": {
+            "forward": false
+        }
+    },
+    {
+        "keys": ["option+shift+down"],
+        "command": "select_lines",
+        "args": {
+            "forward": true
+        }
+    }
+]
+```
