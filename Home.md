@@ -81,14 +81,39 @@ var list = [
 
 
 ### Maximum Line Length
-
-The usual practice is to limit all lines to a maximum of 79 characters. But it is acceptable to use a healthy range of 80 to 120 characters as the upper limit. If you often find yourself going above the upper limit, you can try limiting your variable names to a shorter but more descriptive version.
+The usual practice is to limit all lines to a maximum of 79 characters. But it is acceptable to use a healthy range of 80 to 120 characters as the upper limit.
 
 For Sublime Text users, you can set the following variables on your `Preferences.sublime-settings` file:
 ```
 "rulers":
 [
-	80,
-	100
+    80,
+    100
 ],
 ```
+
+If you often find yourself going above the upper limit, you can try limiting your variable names to a shorter but more descriptive version.
+
+
+### Naming Conventions
+For the `id`, use a hybrid Leszynski-style naming convention based on the tag names. Add the tag name prefix and the descriptor and use camelCase. Only add an `id` to a tag, when you need it.
+
+| Common Tag Names | Prefix |
+|------------------|--------|
+| Window           | win    |
+| View             | vw     |
+| Label            | lbl    |
+| TextField        | txt    |
+| ImageView        | img    |
+
+For the `class`, use a descriptive name that can identify the group the object belongs to. Don't use camelCase for class names. Instead, choose a name that uses lowercase characters and dashes.
+
+```
+<View class="auth-button"
+      id="vwSignUp">
+    <Label class="auth-button-text"
+           text="Sign up" />
+</View>
+```
+
+To feel more natural, you can use a more descriptive tag prefix for Views based on their use in your application. Such as using `opt` for custom radio buttons, or `btn` for custom buttons. Thus, you can also use `btnSignUp` as the `id` for the View above sample.
