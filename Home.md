@@ -40,7 +40,7 @@ For Sublime Text users, you can set the following variables on your `Preferences
 You can also install [TrailingSpaces](https://github.com/SublimeText/TrailingSpaces) to only keep the relevant white spaces in your code.
 
 
-### The Equal Sign and Colon Symbol
+### The Equals Sign and the Colon
 Some operators are easier to read and understand when they are aligned.
 
 ```
