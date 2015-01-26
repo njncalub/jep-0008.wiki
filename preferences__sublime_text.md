@@ -1,6 +1,6 @@
 Sample `Preferences.sublime-settings` file.
 
-```
+```json
 {
     "bold_folder_labels": true,
     "detect_indentation": false,
@@ -33,7 +33,7 @@ Sample `Preferences.sublime-settings` file.
 ```
 
 Sample `Default (OSX).sublime-keymap`
-```
+```json
 [
     {
         "keys": ["command+option+shift+w"],
