@@ -134,8 +134,8 @@ After that, your controller files might look something like this.
 ```js
 var args = arguments[0] || {};
 
-var _ = require("underscore");
-var Q = require("q");
+var _ = require("alloy/underscore");
+var Q = require("vendors/q");
 var utils = require("utils");
 
 var BASE_DPI = 160;
