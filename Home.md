@@ -160,7 +160,7 @@ For Sublime Text users, you can set the following variables on your `Preferences
 
 ## Naming Conventions
 ### IDs and Classes
-For the `id`, use a hybrid Leszynski-style naming convention based on the tag names. Add the tag name prefix and the descriptor and use mixedCase. Only add an `id` to a tag, when you need it.
+For the `id`, use a similar [Leszynski-style naming convention](http://www.dataschenk.com/DS-00008-BE/Leszynski-Naming-Convention/) based on the tag names. Add the tag name prefix and the descriptor and use mixedCase. Only add an `id` to a tag, when you need it.
 
 | Common Tag Names | Prefix |
 |------------------|--------|
