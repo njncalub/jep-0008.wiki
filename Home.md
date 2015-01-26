@@ -20,7 +20,7 @@ This guide is made with users of [Sublime Text](http://www.sublimetext.com) in m
 Spaces are the preferred indentation method. Tabs should be used solely to remain consistent with code that is already indented with tabs. If your project is still in the early days of development, it is recommended to enforce the usage of spaces instead of tabs to make development easier later on.
 
 For Sublime Text users, you can set the following variables on your `Preferences.sublime-settings` file:
-```
+```json
 "draw_white_space": "all",
 "translate_tabs_to_spaces": true,
 ```
@@ -31,7 +31,7 @@ Use 4 spaces per indentation level in all types of files (`.xml`, `.tss`, and `.
 Blank lines inside the same scope should retain their spaces (disable automatic white space trimming) to allow faster reordering and cleaner coding.
 
 For Sublime Text users, you can set the following variables on your `Preferences.sublime-settings` file:
-```
+```json
 "tab_size": 4,
 "trim_automatic_white_space": false,
 "trim_trailing_white_space_on_save": false,
@@ -41,7 +41,7 @@ You can also install [TrailingSpaces](https://github.com/SublimeText/TrailingSpa
 
 For your views, use separate lines for the tag's `class`, and `id` definitions. Always add the classes on the first line, and then the `id` on the next. Use additional spaces to align the start of the next line with the starting character of the first definition.
 
-```
+```xml
 <View class="dash-button"
       id="vwProfileSettings">
     <Label class="dash-button-text"
@@ -52,7 +52,7 @@ For your views, use separate lines for the tag's `class`, and `id` definitions. 
 ### The Equals Sign and the Colon
 Some operators are easier to read and understand when they are aligned.
 
-```
+```js
 var lastName  = "Smith",
     firstName = "John",
     someFunc  = function() {};
@@ -64,7 +64,7 @@ var ctrl = Alloy.createController("index", {
 ```
 
 Don't align everything. If a line has a difference of greater than 5 characters, it is better to leave that line alone.
-```
+```css
 ".some-label": {
     height: "50dp",
     width : "150dp",
@@ -76,7 +76,7 @@ Don't align everything. If a line has a difference of greater than 5 characters,
 ### Trailing Commas
 Like Python, it’s easier to add more elements because you don’t have to remember to add a comma to the previous line. The lines can also be reordered without creating a syntax error. This is normally not allowed in pure JavaScript. But in frameworks like Titanium Alloy that compiles to vanilla JavaScript, trailing commas can be added. 
 
-```
+```js
 var box = {
     "id": 1,
 };
@@ -93,7 +93,7 @@ var list = [
 The usual practice is to limit all lines to a maximum of 79 characters. But it is acceptable to use a healthy range of 80 to 120 characters as the upper limit.
 
 For Sublime Text users, you can set the following variables on your `Preferences.sublime-settings` file:
-```
+```json
 "rulers":
 [
     80,
@@ -117,7 +117,7 @@ For the `id`, use a hybrid Leszynski-style naming convention based on the tag na
 
 For the `class`, use a descriptive name that can identify the group the object belongs to. Don't use camelCase for class names. Instead, choose a name that uses lowercase characters and dashes.
 
-```
+```xml
 <View class="auth-button"
       id="vwSignUp">
     <Label class="auth-button-text"
