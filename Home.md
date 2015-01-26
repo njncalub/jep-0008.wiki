@@ -74,7 +74,7 @@ Don't align everything. If a line has a difference of greater than 5 characters,
 ```
 
 ### Trailing Commas
-Like Python, it’s easier to add more elements because you don’t have to remember to add a comma to the previous line. The lines can also be reordered without creating a syntax error. This is normally not allowed in pure JavaScript. But in frameworks like Titanium Alloy that compiles to vanilla JavaScript, trailing commas can be added. 
+Like Python, it’s easier to add more elements because you don’t have to remember to add a comma to the previous line. The lines can also be reordered without creating a syntax error. This is normally not allowed in JSON. But in frameworks like Titanium Alloy that compiles to vanilla JavaScript, trailing commas can be added. 
 
 ```js
 var box = {
