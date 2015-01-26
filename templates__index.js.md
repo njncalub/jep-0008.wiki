@@ -1,6 +1,6 @@
 Sample `controllers/index.js` file.
 
-```
+```js
 var args = arguments[0] || {};
 
 $.initialize = function() {
