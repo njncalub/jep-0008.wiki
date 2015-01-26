@@ -204,7 +204,7 @@ $.nukeCurrentVideo = function() {};
 ```
 
 ### Directories and Files
-It is recommended to use lowercase characters and dashes(`-`) for your directories. For your files, you can use lowercase characters and double underscores(`_`). You can also add a prefix for assets to group them together by type or by the page they are needed. E.g. `icon__` for logo type images and `auth__` for those needed in the auth pages.
+It is recommended to use lowercase characters and dashes(`-`) for your directories. For your files, you can use lowercase characters and double underscores(`__`). You can also add a prefix for assets to group them together by type or by the page they are needed. E.g. `icon__` for logo type images and `auth__` for those needed in the auth pages.
 
 ```
 views/
