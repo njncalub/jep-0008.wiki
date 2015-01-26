@@ -14,7 +14,7 @@ Many projects have their own coding style guidelines. In the event of any confli
 This guide is made with users of [Sublime Text](http://www.sublimetext.com) in mind. Therefore, the following settings and plug-ins suggested may only apply to this specific brand of text editor.
 
 
-## Code lay-out
+## Code Lay-out
 
 ### Tabs or Spaces?
 Spaces are the preferred indentation method. Tabs should be used solely to remain consistent with code that is already indented with tabs. If your project is still in the early days of development, it is recommended to enforce the usage of spaces instead of tabs to make development easier later on.
