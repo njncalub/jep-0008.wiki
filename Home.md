@@ -125,4 +125,4 @@ For the `class`, use a descriptive name that can identify the group the object b
 </View>
 ```
 
-To feel more natural, you can use a more descriptive tag prefix for Views based on their use in your application. Such as using `opt` for custom radio buttons, or `btn` for custom buttons. Thus, you can also use `btnSignUp` as the `id` for the View above sample.
+To feel more natural, you can use a more descriptive tag prefix for Views based on their use in your application. Such as using `opt` for custom radio buttons, or `btn` for custom buttons. Thus, you can also use `btnSignUp` as the `id` for the View in the above example.
