@@ -105,7 +105,31 @@ If you often find yourself going above the upper limit, you can try limiting you
 
 
 ### Blank Lines
-On the top part of the file, put the `var args` definition, followed by the require statements, and then the global variable definitions. Separate each group with a single blank line. After that, you can add the other methods and variables.
+**Top-level variable and function definitions**
+
+Start the file with the `var args` definition, followed by the require statements, and then the global variable definitions. Separate each group in the top-level with a single blank line.
+
+```js
+// start the top-level with the var args definition
+
+// add require/import statements here
+
+// then the global variable definitions
+```
+
+**Lower-level**
+
+Use two blank lines to separate the top-level and bottom-level of your code. Separate each variable and function definition with a single blank line.
+
+```js
+// function definition
+
+// function definition
+
+// function definition
+```
+
+After that, your controller files might look something like this.
 
 ```js
 var args = arguments[0] || {};
