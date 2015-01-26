@@ -104,8 +104,39 @@ For Sublime Text users, you can set the following variables on your `Preferences
 If you often find yourself going above the upper limit, you can try limiting your variable names to a shorter but more descriptive version.
 
 
-### Naming Conventions
-For the `id`, use a hybrid Leszynski-style naming convention based on the tag names. Add the tag name prefix and the descriptor and use camelCase. Only add an `id` to a tag, when you need it.
+### Blank Lines
+On the top part of the file, put the `var args` definition, followed by the require statements, and then the global variable definitions. Separate each group with a single blank line. After that, you can add the other methods and variables.
+
+```js
+var args = arguments[0] || {};
+
+var _ = require("underscore");
+var Q = require("q");
+var utils = require("utils");
+
+var BASE_DPI = 160;
+
+
+$.initialize = function() {
+    $.intializeViews();
+    $.intializeHandlers();
+};
+
+$.intializeViews = function() {};
+
+$.intializeHandlers = function() {};
+```
+
+Always add a blank EOF line at the end of your files.
+
+For Sublime Text users, you can set the following variables on your `Preferences.sublime-settings` file:
+```json
+"ensure_newline_at_eof_on_save": true,
+```
+
+## Naming Conventions
+### IDs and Classes
+For the `id`, use a hybrid Leszynski-style naming convention based on the tag names. Add the tag name prefix and the descriptor and use mixedCase. Only add an `id` to a tag, when you need it.
 
 | Common Tag Names | Prefix |
 |------------------|--------|
@@ -115,7 +146,7 @@ For the `id`, use a hybrid Leszynski-style naming convention based on the tag na
 | TextField        | txt    |
 | ImageView        | img    |
 
-For the `class`, use a descriptive name that can identify the group the object belongs to. Don't use camelCase for class names. Instead, choose a name that uses lowercase characters and dashes.
+For the `class`, use a descriptive name that can identify the group the object belongs to. Don't use mixedCase for class names. Instead, choose a name that uses lowercase characters and dashes.
 
 ```xml
 <View class="auth-button"
@@ -126,3 +157,46 @@ For the `class`, use a descriptive name that can identify the group the object b
 ```
 
 To feel more natural, you can use a more descriptive tag prefix for Views based on their use in your application. Such as using `opt` for custom radio buttons, or `btn` for custom buttons. Thus, you can also use `btnSignUp` as the `id` for the View in the above example.
+
+### Function Names
+Function names should be in mixedCase. If you need the functions controller-wide, you can add it to the current controller `$`. If you need it app-wide, you can add it to `Alloy.Globals`.
+
+To avoid confusion, you can start function names with a prefix to group them by their use.
+
+| Prefix | Description                |
+|--------|----------------------------|
+| prep   | To prepare an object       |
+| init   | To initialize an object    |
+| on     | For use in event handlers  |
+| do     | To call/activate an action |
+| nuke   | To delete an object        |
+
+```js
+$.prepScoresTable = function() {};
+$.initHandlers = function() {};
+$.onWindowOpened = function() {};
+$.doNotifyUser = function() {};
+$.nukeCurrentVideo = function() {};
+```
+
+### Directories and Files
+It is recommended to use lowercase characters and dashes(`-`) for your directories. For your files, you can use lowercase characters and double underscores(`_`). You can also add a prefix for assets to group them together by type or by the page they are needed. E.g. `icon__` for logo type images and `auth__` for those needed in the auth pages.
+
+```
+views/
+    auth/
+        index.xml
+        login.xml
+        signup.xml
+    static-pages/
+        about.xml
+        terms.xml
+    index.xml
+assets/
+    button/
+        auth__authenticate.png
+        auth__accept.png
+    logo/
+        icon__facebook.png
+        icon__google.png
+```
